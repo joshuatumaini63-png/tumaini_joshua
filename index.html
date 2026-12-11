@@ -1,22 +1,81 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Personal blog and journal of Joshua Tumaini.">
-<title>Joshua Tumaini — Notes & Stories</title>
-<style>
-:root{--ink:#20251f;--muted:#6d756d;--paper:#f7f7f2;--line:#e4e6dc;--green:#536b50;--accent:#dce7d7}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Georgia,serif}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}header{padding:26px 0;border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;gap:20px;font:14px Arial,sans-serif}.brand{font-weight:700;letter-spacing:.04em}.navlinks{display:flex;gap:25px;color:var(--muted)}.hero{padding:100px 0 85px;max-width:780px}.eyebrow{font:12px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.045em;font-weight:400;margin:20px 0}.hero p{font-size:20px;color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-block;padding:11px 18px;border:1px solid var(--green);font:13px Arial,sans-serif}.btn.primary{background:var(--green);color:white}.section-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:26px}.section-head h2{font-size:30px;font-weight:400;margin:0}.posts{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.post{padding:25px;background:#fff;border:1px solid var(--line);min-height:210px}.post time,.tag{font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}.post h3{font-size:25px;line-height:1.2;font-weight:400;margin:13px 0}.post p{color:var(--muted);margin:0}.post a.more{display:inline-block;margin-top:18px;font:12px Arial,sans-serif;text-decoration:underline}.about{margin:90px 0;padding:40px;background:var(--accent);display:grid;grid-template-columns:1fr 2fr;gap:35px}.about h2{font-size:30px;font-weight:400;margin:0}.about p{margin:0;color:#465345}footer{border-top:1px solid var(--line);padding:25px 0;margin-top:70px;color:var(--muted);font:12px Arial,sans-serif;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:650px){.hero{padding:70px 0}.posts{grid-template-columns:1fr}.about{grid-template-columns:1fr;padding:28px}.navlinks{gap:12px}.navlinks a:nth-child(2){display:none}}
-</style></head>
-<body><header><div class="wrap nav"><a class="brand" href="#">JOSHUA TUMAINI</a><nav class="navlinks"><a href="#journal">Journal</a><a href="#about">About</a><a href="mailto:hello@example.com">Contact</a></nav></div></header>
-<main class="wrap"><section class="hero"><div class="eyebrow">A personal journal</div><h1>Ideas, stories &<br>things worth sharing.</h1><p>Welcome to my corner of the internet. A place for reflections, lessons, creative writing and the little things that make life meaningful.</p><div class="actions"><a class="btn primary" href="#journal">Read the journal</a><a class="btn" href="#about">A little about me</a></div></section>
-<section id="journal"><div class="section-head"><h2>Latest writing</h2><span class="eyebrow">The journal</span></div><div class="posts">
-<article class="post"><time>Reflections · 4 min read</time><h3>The value of paying attention</h3><p>Some of the most important lessons arrive quietly. Learning to notice them can change the way we move through the world.</p><a class="more" href="mailto:hello@example.com?subject=The%20value%20of%20paying%20attention">Read more / discuss</a></article>
-<article class="post"><time>Personal growth · 3 min read</time><h3>Becoming, one day at a time</h3><p>Growth is rarely a straight line. It is built through curiosity, patience, small choices and the courage to begin again.</p><a class="more" href="mailto:hello@example.com?subject=Becoming%2C%20one%20day%20at%20a%20time">Read more / discuss</a></article>
-<article class="post"><time>Creative writing · 5 min read</time><h3>On words and the stories we tell</h3><p>Writing gives shape to thoughts that might otherwise remain hidden. It helps us make sense of experience and share it with others.</p><a class="more" href="mailto:hello@example.com?subject=On%20words%20and%20stories">Read more / discuss</a></article>
-<article class="post"><time>Learning · 4 min read</time><h3>Stay curious</h3><p>Every question opens a door. The willingness to keep learning may be one of the most useful habits we can cultivate.</p><a class="more" href="mailto:hello@example.com?subject=Stay%20curious">Read more / discuss</a></article>
-</div></section>
-<section class="about" id="about"><div><div class="eyebrow">A little introduction</div><h2>About me</h2></div><p>I’m Joshua Tumaini. I’m interested in people, ideas, medicine, language and the stories that connect us. This blog is a space to document what I’m learning, share my writing and think out loud. Thanks for being here.</p></section></main>
-<footer class="wrap"><span>© <span id="year"></span> Joshua Tumaini. All rights reserved.</span><span>Made with care · Keep learning, keep writing.</span></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The personal journal of Joshua Tumaini — reflections, creative writing, learning and stories.">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>Joshua Tumaini — Journal & Stories</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="wordmark" href="#home" aria-label="Joshua Tumaini home">JT<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#journal">Journal</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <button class="nav-write" id="open-editor">Write a post <span>↗</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PERSONAL JOURNAL & CREATIVE SPACE</p>
+        <h1>Thoughts worth<br><em>putting into words.</em></h1>
+        <p class="hero-intro">A little corner for reflections, stories, lessons and ideas. I’m Joshua Tumaini — welcome to my journal.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#journal">Explore the journal <span>↓</span></a><a class="text-link" href="#about">Get to know me <span>↗</span></a></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract illustration of a notebook and growing leaves" role="img">
+        <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+        <div class="paper-card"><div class="paper-top">FIELD NOTES <span>NO. 001</span></div><div class="paper-rule"></div><div class="paper-title">Observe.<br>Reflect.<br><i>Become.</i></div><div class="paper-bottom">A LIFE IN PROGRESS</div></div>
+        <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✳</div>
+      </div>
+      <div class="hero-foot"><span>NAIROBI, KENYA · ONLINE</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="journal-section" id="journal">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">THE JOURNAL</p><h2>Recent <em>writing</em></h2></div><p class="section-note">A collection of things I’m learning,<br>thinking about and finding meaningful.</p></div>
+        <div class="journal-tools"><label class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search articles..." aria-label="Search articles"></label><div class="filter-list" id="filter-list" aria-label="Filter posts"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Reflections">Reflections</button><button class="filter" data-filter="Learning">Learning</button><button class="filter" data-filter="Creative writing">Creative writing</button></div></div>
+        <div class="post-grid" id="post-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No articles match that search. Try another phrase.</p>
+        <div class="journal-bottom"><span id="post-count">A FEW NOTES FROM MY JOURNAL</span><button class="text-link" id="show-all">Back to all posts ↑</button></div>
+      </div>
+    </section>
+
+    <section class="about-section container" id="about">
+      <div class="about-label"><p class="eyebrow">A LITTLE ABOUT ME</p><span class="about-number">01 / 03</span></div>
+      <div class="about-content"><h2>Curious by nature.<br><em>Learning by living.</em></h2><p>I’m Joshua Tumaini — a student, writer and lifelong learner. I’m drawn to medicine, language, human stories and the ideas that help us understand ourselves and the world around us.</p><p>This website is my personal space to think out loud, keep a record of what I learn, and share pieces of writing along the way. I’m glad you found your way here.</p><a class="text-link" href="mailto:hello@example.com">Say hello <span>↗</span></a></div>
+      <div class="about-stamp">KEEP<br>GROWING<span>✳</span></div>
+    </section>
+
+    <section class="quote-section"><div class="container quote-inner"><span class="quote-mark">“</span><blockquote>There is always something worth noticing,<br>and always something new to learn.</blockquote><p>NOTES TO SELF</p></div></section>
+
+    <section class="contact-section container" id="contact"><div><p class="eyebrow">LET’S CONNECT</p><h2>Have a thought<br>to <em>share?</em></h2></div><div class="contact-copy"><p>I enjoy thoughtful conversations, new perspectives and connecting with people who are curious about the world.</p><a class="button button-dark" href="mailto:hello@example.com">Send me an email <span>↗</span></a><small>Replace hello@example.com in index.html with your preferred email address.</small></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-top"><a class="wordmark" href="#home">JT<span>.</span></a><p>Written with curiosity and a little courage.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div><div class="container footer-bottom"><span>© <span id="current-year"></span> JOSHUA TUMAINI</span><span>MADE FOR THE LOVE OF WORDS.</span></div></footer>
+
+  <dialog class="editor-dialog" id="editor-dialog" aria-labelledby="editor-title">
+    <form id="post-form" class="editor-form">
+      <div class="editor-head"><div><p class="eyebrow">YOUR PERSONAL SPACE</p><h2 id="editor-title">Write a <em>new post</em></h2></div><button type="button" class="close-editor" id="close-editor" aria-label="Close">×</button></div>
+      <label>Post title<input name="title" required maxlength="100" placeholder="Give your post a title"></label>
+      <div class="editor-row"><label>Category<select name="category"><option>Reflections</option><option>Learning</option><option>Creative writing</option><option>Personal</option></select></label><label>Reading time<select name="reading"><option>3 min read</option><option>4 min read</option><option>5 min read</option><option>7 min read</option><option>10 min read</option></select></label></div>
+      <label>Short introduction<textarea name="excerpt" required maxlength="220" rows="2" placeholder="A short preview of your article"></textarea></label>
+      <label>Your article<textarea name="body" required rows="7" placeholder="Start writing here..."></textarea></label>
+      <p class="editor-note">Posts created here are saved in this browser only. To publish them for everyone, add the article to the website files and push the changes to GitHub.</p>
+      <button class="button button-dark submit-post" type="submit">Save post <span>↗</span></button>
+      <p class="form-message" id="form-message" role="status"></p>
+    </form>
+  </dialog>
+  <dialog class="read-dialog" id="read-dialog" aria-labelledby="read-title"><div class="read-content"><button class="close-editor read-close" id="close-read" aria-label="Close">×</button><p class="eyebrow" id="read-meta"></p><h2 id="read-title"></h2><p class="read-excerpt" id="read-excerpt"></p><div class="read-body" id="read-body"></div></div></dialog>
+</body>
+</html>
